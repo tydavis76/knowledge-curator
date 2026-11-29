@@ -2,194 +2,173 @@
 tags: [dashboard]
 ---
 
-# Weekly Knowledge Digest — November 22, 2026
+# Weekly Knowledge Digest — November 29, 2026
 
-> **~204 min of active reading this week.**
+> **~186 min of active reading this week.**
 
 ## Read This Week
 *High signal — read these first*
 
-### [The War Against Slop and an Emerging Weapon to Fight it: Formal Verification](https://latent.space/p/formal-verification)
+### [Inside the AI Training Data Market — Gabe Greenberg, G2i](https://latent.space/p/inside_the_ai_training_data_market_gabe_greenberg_g2i)
 **Source:** Latent Space | **Domain:** Ai Systems | **~14 min**
 
-*Why it matters:* Reframes formal verification from specialist discipline to production-engineering primitive — changes how you evaluate correctness guarantees in AI-assisted codebases.
+*Why it matters:* The exclusivity/discount tradeoff in training data procurement is a durable mechanism-design problem that will shape competitive moats in AI for years — understanding how labs price data scarcity changes how you reason about frontier differentiation.
 
 ---
 
-### [How Public Evals Work and Fail, and What Should Change](https://eugeneyan.com/writing/public-evals)
-**Source:** Eugene Yan | **Domain:** Ai Systems | **~12 min**
+### [GLM-5.4: Toward Generalized Coding with Our First Loop Transformer](https://simonwillison.net/2026/Nov/23/glm-54)
+**Source:** Simon Willison's Weblog | **Domain:** Ai Systems | **~10 min**
 
-*Why it matters:* A structural teardown of 12 benchmarks that equips you to detect evaluation gaming before you rely on a score for a production decision.
-
----
-
-### [How Meta Uses AI Agents to Scale ML Innovations Across Ads Ranking Models](https://engineering.fb.com/2026/11/18/ml-applications/ai-agents-to-scale-ml-innovations-across-ads-ranking-models)
-**Source:** Meta Engineering | **Domain:** Distributed Systems | **~14 min**
-
-*Why it matters:* Concretizes the architecture of autonomous ML experimentation at scale — the agent-as-researcher pattern has direct implications for how you staff and pipeline ML infrastructure.
+*Why it matters:* The looped transformer architecture — running layers multiple times per forward pass rather than once — is a genuine architectural departure worth tracking as a mental model for compute-at-inference tradeoffs.
 
 ---
 
-### [Design Once, Deploy at Scale: Building a Template-Driven ML Ecosystem](https://engineering.fb.com/2026/11/18/ml-applications/design-once-deploy-at-scale-template-driven-ml-ecosystem)
-**Source:** Meta Engineering | **Domain:** Distributed Systems | **~12 min**
+### [Three LLM inflection points in twelve months](https://simonwillison.net/2026/Nov/24/llm-inflection-points)
+**Source:** Simon Willison's Weblog | **Domain:** Ai Systems | **~14 min**
 
-*Why it matters:* Introduces a template-propagation model for ML deployment that reframes the bottleneck from innovation to reliable dissemination — directly applicable to any org managing many production models.
-
----
-
-### [Network Researchers Nail Down Theory of 'Perfect Resilience'](https://www.quantamagazine.org/network-researchers-nail-down-theory-of-perfect-resilience-20261120)
-**Source:** Quanta Magazine | **Domain:** Distributed Systems | **~12 min**
-
-*Why it matters:* Identifies four irreducible network substructures that cause routing loops — a durable structural result that sharpens how you reason about fault-tolerance and topology design in distributed systems.
+*Why it matters:* A practitioner's framework for distinguishing genuine capability discontinuities from incremental improvement — useful for calibrating when architectural assumptions need to be revisited in systems built on top of LLMs.
 
 ---
 
-### [Symmetry as a common origin of hierarchical emergence and abstraction](https://comdig.cssociety.org/2026/11/21/symmetry-as-a-common-origin-of-hierarchical-emergence-and-abstraction)
-**Source:** Complexity Digest | **Domain:** Science Complexity | **~15 min**
+### [My excellent Conversation with Moxie Marlinspike of Signal](https://marginalrevolution.com/marginalrevolution/2026/11/my-excellent-conversation-with-moxie-marlinspike-of-signal.html)
+**Source:** Marginal Revolution | **Domain:** Distributed Systems | **~14 min**
 
-*Why it matters:* Proposes symmetry-breaking as the unifying mechanism behind why layered systems (biological, computational, social) develop stable abstraction levels — directly reframes how you model emergent complexity in multi-tier architectures.
-
----
-
-### [Slower but Faster: When Self-Organized Traffic Flows Beat Traffic Signal Control](https://comdig.cssociety.org/2026/11/19/slower-but-faster-when-self-organized-traffic-flows-beat-traffic-signal-control)
-**Source:** Complexity Digest | **Domain:** Science Complexity | **~10 min**
-
-*Why it matters:* Demonstrates with network-wide empirics that decentralized local-interaction protocols can outperform centralized optimal control — a generalizable lesson about when to prefer coordination over orchestration in distributed systems.
+*Why it matters:* Marlinspike's inversion — surveilling AI models rather than the humans using them — reframes the standard privacy-vs-safety tradeoff into a systems architecture question with long-term policy and engineering implications.
 
 ---
 
-### [AI Company Employees Should Unionize](https://3quarksdaily.com/3quarksdaily/2026/11/ai-company-employees-should-unionize.html)
-**Source:** 3 Quarks Daily | **Domain:** Economics Finance | **~10 min**
+### [Language Models Can Rewrite Their Own Weights](https://3quarksdaily.com/3quarksdaily/2026/11/language-models-can-rewrite-their-own-weights.html)
+**Source:** 3 Quarks Daily (arXiv) | **Domain:** Ai Systems | **~14 min**
 
-*Why it matters:* Reframes AI safety as a mechanism-design problem — how do you create credible internal commitment devices when exit and voice are both structurally costly — with direct implications for how AI orgs actually govern themselves.
+*Why it matters:* If LLMs can self-modify weights at inference time, the frozen-model assumption underlying most MLOps architecture becomes wrong — this forces a rethink of model versioning, rollback, and safety guarantees in production.
 
 ---
 
-### [How Google Traced GKE API Timeouts to a Linux Kernel TCP Bug](https://www.infoq.com/news/2026/11/gke-kernel-network-bug)
+### [Pandora's Toolbox Or Why Agent Safety Cannot Be Verified](https://comdig.cssociety.org/2026/11/22/pandoras-toolbox-or-why-agent-safety-cannot-be-verified)
+**Source:** Complexity Digest | **Domain:** Ai Systems | **~12 min**
+
+*Why it matters:* Proving via undecidability that LLM-plus-compute-device agents cannot have safety verified algorithmically gives you a formal ceiling on what audits, red-teaming, and sandboxing can ever guarantee — a durable constraint for any production agent deployment.
+
+---
+
+### [Google Enhances its Open-Source MaxText Training Framework for Long-Context Training](https://www.infoq.com/news/2026/11/google-long-context-training)
+**Source:** InfoQ | **Domain:** Distributed Systems | **~8 min**
+
+*Why it matters:* Four distinct context-parallelism strategies mapped to concrete bottlenecks (compute, memory, communication) at 14M-token scale gives you a usable taxonomy for where your own long-context training will break first.
+
+---
+
+### [How Anthropic builds software in 2026 with Katelyn Lesse](https://newsletter.pragmaticengineer.com/p/how-anthropic-builds-software-in)
+**Source:** The Pragmatic Engineer | **Domain:** Distributed Systems | **~12 min**
+
+*Why it matters:* A concrete account of rewriting a high-stakes AI API in Rust under agentic workflows reveals which engineering process assumptions break first when AI agents become primary contributors rather than assistants.
+
+---
+
+### [From Fan-Out to Fast: Sub-100ms API Design in Distributed Systems](https://www.infoq.com/presentations/sub-100ms-latency-distributed-systems)
+**Source:** InfoQ | **Domain:** Distributed Systems | **~20 min**
+
+*Why it matters:* Hop-by-hop latency budgets and async fanout tradeoffs are durable design primitives that reframe tail-latency problems as allocation decisions rather than implementation details.
+
+---
+
+### [Netflix Builds Quasar to Measure the Blast Radius of Library API Changes](https://www.infoq.com/news/2026/11/netflix-quasar-api-impact)
 **Source:** InfoQ | **Domain:** Distributed Systems | **~12 min**
 
-*Why it matters:* Three-bug interaction across GKE, Private Service Connect, and the Linux kernel is a masterclass in how distributed system failures hide in layer boundaries — the diagnostic reasoning pattern generalizes far beyond this specific stack.
-
----
-
-### [Uber Cuts Translation Cache Memory by up to 90% While Keeping P99 Latency Below 1 MS](https://www.infoq.com/news/2026/11/uber-go-translation-cache)
-**Source:** InfoQ | **Domain:** Distributed Systems | **~10 min**
-
-*Why it matters:* The hybrid in-memory/disk architecture that achieves >99.9% hit rate at <100µs miss latency is a reusable mental model for any high-read, memory-constrained cache design — not Uber-specific.
-
----
-
-### [Inference engineering for software engineers](https://newsletter.pragmaticengineer.com/p/inference-engineering-for-software-engineers)
-**Source:** The Pragmatic Engineer | **Domain:** Ai Systems | **~18 min**
-
-*Why it matters:* Covers the architectural decision tree — when to leave frontier APIs, how KV cache shapes provider selection, and GPU cost/latency tradeoffs — giving engineers a durable framework before those choices become urgent.
-
----
-
-### [Claude Code Has Been Leaking Secrets Through Its "Don't Ask Again" Feature](https://www.infoq.com/news/2026/11/claude-code-leaking-secrets)
-**Source:** InfoQ | **Domain:** Ai Systems | **~8 min**
-
-*Why it matters:* Exposes a structural failure mode of agentic tools persisting credentials to local files that drift into version control — the threat model for any agent with persistent state storage needs to be rebuilt around this pattern.
+*Why it matters:* Treats API change impact as a queryable graph problem using semantic indexing, which generalizes to any large-scale dependency management challenge beyond Netflix's specific stack.
 
 ---
 
 ## Weekend Deep Dive
 *One long-form piece worth the time*
 
-### [Engineering AI Discover](https://netflixtechblog.com/engineering-ai-discover-e244944cdc38)
-**Source:** Netflix Tech Blog | **Domain:** Distributed Systems | **~22 min**
+### [Five Facts About Stablecoins](https://marginalrevolution.com/marginalrevolution/2026/11/five-facts-about-stablecoins.html)
+**Source:** Marginal Revolution | **Domain:** Economics Finance | **~25 min**
 
-*Why it matters:* A rare production-grade account of the full intelligence layer stack — retrieval, ranking, personalization, and latency tradeoffs — that generalizes beyond recommendations to any real-time AI decision surface.
-
----
-
-### [The Anthropic IPO](https://marginalrevolution.com/marginalrevolution/2026/11/the-anthropic-ipo.html)
-**Source:** Marginal Revolution | **Domain:** Economics Finance | **~10 min**
-
-*Why it matters:* Uses the IPO decision as revealed-preference evidence about the realistic probability distribution over transformative AI timelines — forces you to reason about how market structure and capital constraints shape what AI safety commitments are actually credible.
+*Why it matters:* Wallet-level blockchain data from 2020–2025 revealing that stablecoins have shifted toward low-value, high-velocity transactions changes the mental model of stablecoins from 'crypto settlement layer' to 'shadow payments infrastructure' — with deep implications for how payment systems at scale actually evolve.
 
 ---
 
-### [Article: Building Reliability Into the Cloud: Observability as the Control Plane for Multi-Region Failover](https://www.infoq.com/articles/observability-control-plane-failover)
-**Source:** InfoQ | **Domain:** Distributed Systems | **~25 min**
+### [What Do Gödel's Incompleteness Theorems Truly Mean?](https://comdig.cssociety.org/2026/11/26/what-do-godels-incompleteness-theorems-truly-mean)
+**Source:** Complexity Digest (Quanta Magazine) | **Domain:** Philosophy Foundations | **~6 min**
 
-*Why it matters:* Reframes observability from passive telemetry to an active control plane that owns failover decisions — a durable architectural shift that changes how you design SLO pipelines, DNS TTL strategy, and automated recovery systems.
+*Why it matters:* Understanding incompleteness at the level of mechanism — not just the theorem statement — gives you a reusable mental model for why any sufficiently expressive formal system (including agent safety specifications and distributed consensus protocols) will contain truths it cannot prove, which pairs directly with the agent-safety undecidability paper this week.
+
+---
+
+### [Finetuning Your Embedding Model for Better Search: Learning from Agentic Search at Dell](https://www.infoq.com/presentations/fine-tune-enterprise-rag-embeddings)
+**Source:** InfoQ | **Domain:** Ai Systems | **~25 min**
+
+*Why it matters:* Demonstrates that RAG retrieval failures are fundamentally an embedding distribution mismatch problem, and hard-negative contrastive training is the lever — a reframe that changes how you diagnose production RAG systems.
 
 ---
 
 ## Cross-Domain Spark
 *Outside your primary domains*
 
-### [Will AI Growth Reach the Developing World?](https://marginalrevolution.com/marginalrevolution/2026/11/will-ai-growth-reach-the-developing-world.html)
-**Source:** Marginal Revolution | **Domain:** Economics Finance | **~10 min**
+### [HumanFish — Predicting Who Actually Wins a Human Chess Game](https://marginalrevolution.com/marginalrevolution/2026/11/humanfish-predicting-who-actually-wins-a-human-chess-game.html)
+**Source:** Marginal Revolution | **Domain:** Science Complexity | **~10 min**
 
-*Why it matters:* A growth-model framework for AI diffusion across economic tiers forces you to reason about access asymmetry and infrastructure dependencies in terms that don't appear in typical systems design thinking.
+*Why it matters:* Building a model that predicts human-error-conditional outcomes rather than perfect-play outcomes is a transferable design principle for any evaluation system where the agent under study is imperfect — directly applicable to how you instrument and interpret production ML systems.
 
 ---
 
 ## Archive (Optional)
 *Bookmark — not urgent*
 
-### [AIs vs. humans in economics papers](https://marginalrevolution.com/marginalrevolution/2026/11/ais-vs-humans-in-economics-papers.html)
-**Source:** Marginal Revolution | **Domain:** Ai Systems | **~? min**
-
-*Why it matters:* The finding that 842 of 1,000 AI-generated economics papers contained severe errors is a durable calibration data point for anyone reasoning about agentic research pipelines.
-
----
-
-### [External sandboxes for coding agents](https://simonwillison.net/2026/Nov/17/external-sandboxes-for-coding-agents)
-**Source:** Simon Willison's Weblog | **Domain:** Ai Systems | **~? min**
-
-*Why it matters:* Practical sandboxing patterns for local coding agents — reference when hardening your own agent execution environments.
-
----
-
-### [Quad9's withdrawal from France: A canary in the coal mine](https://blog.cloudflare.com/quad9-withdrawal-from-france)
+### [Probing DNS at Cloudflare](https://blog.cloudflare.com/probing-dns-at-cloudflare)
 **Source:** Cloudflare Blog | **Domain:** Distributed Systems | **~? min**
 
-*Why it matters:* DNS-level content filtering mandates are a durable regulatory threat vector; this is the clearest technical and policy argument against them available.
+*Why it matters:* Solid engineering write-up on extending internal testing frameworks to networking protocols — worth bookmarking as a reference for teams building protocol-level observability.
 
 ---
 
-### [A simple observation](https://marginalrevolution.com/marginalrevolution/2026/11/a-simple-observation.html)
+### [Can America grow its way out of debt?](https://marginalrevolution.com/marginalrevolution/2026/11/can-america-grow-its-way-out-of-debt.html)
 **Source:** Marginal Revolution | **Domain:** Economics Finance | **~? min**
 
-*Why it matters:* Cowen's one-paragraph market signal — Anthropic down 10% the day of a Riemann proof, cybersecurity up — is a compressed mental model for how markets price AI capability versus AI deployment risk.
+*Why it matters:* The AI-driven-growth-and-debt-dynamics debate is early but will become more consequential — Cowen's pushback on Wolfers is worth having in memory when this resurfaces in macro discussions.
 
 ---
 
-### [BREAKING NEWS: A Claimed Proof of the Riemann Hypothesis](https://3quarksdaily.com/3quarksdaily/2026/11/breaking-news-a-claimed-proof-of-the-riemann-hypothesis.html)
-**Source:** 3 Quarks Daily | **Domain:** Science Complexity | **~? min**
+### [The Incredible, Elegant DNA Repair System Makes Gene Editing Work](https://www.quantamagazine.org/the-incredible-elegant-dna-repair-system-makes-gene-editing-work-20261123)
+**Source:** Quanta Magazine | **Domain:** Science Complexity | **~? min**
 
-*Why it matters:* Worth bookmarking to track verification status — if confirmed, implications for cryptographic hardness assumptions ripple into every distributed system built on number-theoretic security.
+*Why it matters:* The error-correction architecture of biological systems is a durable cross-domain reference for anyone reasoning about fault tolerance — bookmark for when the analogy is needed.
 
 ---
 
-### [Collective noise filtering in complex networks](https://comdig.cssociety.org/2026/11/20/collective-noise-filtering-in-complex-networks)
+### [Has AI just cracked Internet encryption? Rumoured 'bombshell' stuns scientists](https://3quarksdaily.com/3quarksdaily/2026/11/has-ai-just-cracked-internet-encryption-rumoured-bombshell-stuns-scientists.html)
+**Source:** 3 Quarks Daily (Nature) | **Domain:** Distributed Systems | **~? min**
+
+*Why it matters:* If the claim holds under scrutiny, the security model underpinning every TLS-secured distributed system changes; worth revisiting once peer review surfaces — bookmark now, evaluate in 4–6 weeks.
+
+---
+
+### [The Joy of Why | Can Network Science Transform Health and Nutrition?](https://comdig.cssociety.org/2026/11/28/the-joy-of-why-can-network-science-transform-health-and-nutrition)
 **Source:** Complexity Digest | **Domain:** Science Complexity | **~? min**
 
-*Why it matters:* Methodologically relevant reference for anyone doing reliability analysis on graph-structured data — addresses how network topology itself can be used to denoise edge-weight uncertainty.
+*Why it matters:* A practitioner-accessible survey of how network science formalizes emergence in biological systems — useful background for reasoning about emergent failure modes in large distributed graphs.
 
 ---
 
-### [Meta TLX, a Native GPU Compiler Extension Supporting Advanced Hardware Capabilities](https://www.infoq.com/news/2026/11/meta-triton-tlx-gpu-compiler)
+### [Dark Imagination: The Legacy of David Graeber](https://3quarksdaily.com/3quarksdaily/2026/11/dark-imagination-the-legacy-of-david-graeber.html)
+**Source:** 3 Quarks Daily | **Domain:** Philosophy Foundations | **~? min**
+
+*Why it matters:* Graeber's mechanism-design intuitions about bureaucratic debt and invisible labor costs have durable application to understanding org incentives that shape engineering culture — not urgent but high leverage for a later read.
+
+---
+
+### [Meta Brings Code Review Auto-Approval More Mainstream with PyTorch GreenLight](https://www.infoq.com/news/2026/11/uber-agent-spend-steady)
 **Source:** InfoQ | **Domain:** Ai Systems | **~? min**
 
-*Why it matters:* TLX bridging high-level Triton abstractions to low-level GPU control is architecturally significant for ML infra engineers but requires hands-on context to extract full value — worth revisiting when evaluating GPU kernel optimization strategies.
+*Why it matters:* RADAR/GreenLight's risk-score-plus-LLM-review architecture is a concrete reference design for AI-in-the-loop safety gates; worth revisiting when evaluating agentic automation in CI/CD.
 
 ---
 
-### [QCon San Francisco 2026: The Future of Apache Iceberg](https://www.infoq.com/news/2026/11/iceberg-v4-metadata)
+### [Engineering Reliable Telematics from Smartphone Sensors](https://www.infoq.com/articles/engineering-reliable-smartphone-sensor-telematics)
 **Source:** InfoQ | **Domain:** Distributed Systems | **~? min**
 
-*Why it matters:* Iceberg V4's metadata redesign for high-frequency writes addresses a known scalability ceiling in the open table format ecosystem — bookmark for when evaluating lakehouse architecture decisions.
-
----
-
-### [Google Donates Agent Substrate and gVisor to the CNCF to Secure AI Agents at Scale](https://www.infoq.com/news/2026/11/google-substrate-gvisor-cncf)
-**Source:** InfoQ | **Domain:** Ai Systems | **~? min**
-
-*Why it matters:* CNCF governance of agent sandboxing primitives signals where the emerging security perimeter for agentic workloads will standardize — track as the ecosystem consolidates.
+*Why it matters:* The sensor fusion and platform-managed sampling constraints described here are a useful reference for any system that ingests noisy, heterogeneous edge telemetry at scale.
 
 ---
 
