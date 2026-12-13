@@ -2,6 +2,7 @@
 
 All weekly knowledge digests, newest first.
 
+- [December 13, 2026](2026-12-13.md)
 - [December 6, 2026](2026-12-06.md)
 - [November 29, 2026](2026-11-29.md)
 - [November 22, 2026](2026-11-22.md)

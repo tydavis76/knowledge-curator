@@ -2,194 +2,194 @@
 tags: [dashboard]
 ---
 
-# Weekly Knowledge Digest — December 6, 2026
+# Weekly Knowledge Digest — December 13, 2026
 
-> **~204 min of active reading this week.**
+> **~220 min of active reading this week.**
 
 ## Read This Week
 *High signal — read these first*
 
-### [Project Quantum Leap: Cloudflare will be fully post-quantum in 2027](https://blog.cloudflare.com/project-quantum-leap)
+### [Open-sourcing Infire: Lessons from building an inference engine in Rust](https://blog.cloudflare.com/open-sourcing-infire)
+**Source:** Cloudflare Blog | **Domain:** Distributed Systems | **~14 min**
+
+*Why it matters:* Disaggregated prefill over RDMA is the architectural direction for high-throughput LLM inference at scale — this gives you a concrete, benchmarked implementation to reason from, not just a whitepaper.
+
+---
+
+### [Inference in Netflix's Model Serving: From Classical ML to LLMs](https://netflixtechblog.com/inference-in-netflixs-model-serving-from-classical-ml-to-llms-28ba6b9b08f1)
+**Source:** Netflix Tech Blog | **Domain:** Distributed Systems | **~12 min**
+
+*Why it matters:* Traces the full architectural evolution from in-process JVM calls to a unified Triton-backed service, surfacing the invariants that survive each transition — a durable mental model for ML platform design.
+
+---
+
+### [How US and Chinese LLMs Build on Each Other](https://magazine.sebastianraschka.com/p/how-us-and-chinese-llms-build-on)
+**Source:** Ahead of AI | **Domain:** Ai Systems | **~15 min**
+
+*Why it matters:* Maps the actual lineage of architectural components across labs, replacing the narrative of competing silos with a more accurate model of distributed knowledge diffusion — changes how you assess capability gaps.
+
+---
+
+### [What we learned from scaling Git to 40 million repos in 3 months](https://blog.cloudflare.com/scaling-artifacts-to-40-million-repos)
 **Source:** Cloudflare Blog | **Domain:** Distributed Systems | **~10 min**
 
-*Why it matters:* Reframes post-quantum migration from theoretical future-work into an active infrastructure deadline with concrete 2027 scope — forces you to audit your own systems' cryptographic surface area now.
+*Why it matters:* Post-mortem style engineering deep-dive on scaling a stateful, protocol-constrained system under sudden load — the failure modes and mitigations generalize well beyond Git.
 
 ---
 
-### [Using AI to Expand the Cryptanalytic Frontiers of AEGIS-128L](https://engineering.fb.com/2026/12/02/security/using-ai-to-expand-the-cryptanalytic-frontiers-of-aegis-128l)
-**Source:** Meta Engineering | **Domain:** Distributed Systems | **~12 min**
+### [From Domain Expertise to AI Agents: Scaling Ads Inference Fleet Optimization at Meta](https://engineering.fb.com/2026/12/07/ml-applications/from-domain-expertise-to-ai-agents-scaling-ads-inference-fleet-optimization-at-meta)
+**Source:** Meta Engineering | **Domain:** Ai Systems | **~12 min**
 
-*Why it matters:* Demonstrates a durable new methodology — AI-assisted formal cryptanalysis outperforming prior human work — which generalizes to any domain where AI can exhaustively search structured proof spaces.
-
----
-
-### [Post-quantum cryptography is still safe](https://blog.cloudflare.com/pq-is-still-safe)
-**Source:** Cloudflare Blog | **Domain:** Distributed Systems | **~10 min**
-
-*Why it matters:* Provides the technical grounding needed to distinguish real cryptographic risk from vendor panic — essential calibration for any engineer making migration decisions under urgency pressure.
+*Why it matters:* Concretizes the architecture of a production orchestration agent doing real capacity optimization, giving you a reference design for where human domain expertise gets encoded — and where it breaks — in multi-agent fleet management.
 
 ---
 
-### [Meta Long Memory Search Modeling: How Meta Is Scaling Extended History Context for Ads Recommendation Modeling](https://engineering.fb.com/2026/12/04/ml-applications/meta-long-memory-search)
-**Source:** Meta Engineering | **Domain:** Distributed Systems | **~12 min**
-
-*Why it matters:* Applying RAG-style retrieval to user history in recommendation systems is a durable architectural pattern that transfers directly to any sequential modeling problem at scale.
-
----
-
-### [What if the past internet became decryptable?](https://marginalrevolution.com/marginalrevolution/2026/12/what-if-the-past-internet-became-decryptable.html)
-**Source:** Marginal Revolution | **Domain:** Distributed Systems | **~8 min**
-
-*Why it matters:* If the cryptographic assumptions underpinning 25 years of internet traffic are collapsing, every system-design decision about data retention, key management, and forward secrecy needs to be revisited now — this reframes 'harvest now, decrypt later' from a theoretical threat to an operational emergency.
-
----
-
-### [What Is Intelligence? Lessons from AI About Evolution, Computing, and Minds by Blaise Agüera y Arcas](https://comdig.cssociety.org/2026/12/02/what-is-intelligence-lessons-from-ai-about-evolution-computing-and-minds-by-blaise-aguera-y-arcas)
+### [Claims of emergence in AI should be grounded in information decomposition [NeurIPS Spotlight paper]](https://comdig.cssociety.org/2026/12/11/claims-of-emergence-in-ai-should-be-grounded-in-information-decomposition-neurips-spotlight-paper)
 **Source:** Complexity Digest | **Domain:** Ai Systems | **~15 min**
 
-*Why it matters:* Reframes general intelligence as an evolutionary inevitability rather than an engineering target, which changes how you evaluate AI capability benchmarks and architecture choices — prediction as the substrate of mind is a durable lens.
+*Why it matters:* Replaces the vague hand-waving around 'emergence' in AI systems with a precise information-theoretic framework — after reading this, you can distinguish genuine synergy from measurement artifact in any multi-agent or scaling claim.
 
 ---
 
-### [With a Counterexample, Mathematicians Show That It's an Unfair World](https://www.quantamagazine.org/with-a-counterexample-mathematicians-show-that-its-an-unfair-world-20261202)
-**Source:** Quanta Magazine | **Domain:** Science Complexity | **~10 min**
+### [Are multi-agent systems excessively bureaucratic?](https://marginalrevolution.com/marginalrevolution/2026/12/are-multi-agent-systems-excessively-bureaucratic.html)
+**Source:** Marginal Revolution | **Domain:** Ai Systems | **~8 min**
 
-*Why it matters:* A formal proof that envy-free fair division is sometimes mathematically impossible is a durable constraint anyone designing resource allocation or scheduling systems needs embedded in their reasoning, not just their reading list.
-
----
-
-### [What was coding?](https://aeon.co/essays/programming-existed-before-code-it-will-survive-ai-too)
-**Source:** Aeon Essays | **Domain:** Philosophy Foundations | **~12 min**
-
-*Why it matters:* Separating 'programming' as a cognitive discipline from 'coding' as a syntax skill clarifies what AI actually automates versus what it cannot — a mental model that should inform how senior engineers mentor, hire, and structure AI-assisted workflows.
+*Why it matters:* Anthropic's internal finding that multi-agent AI systems reproduce pathological multi-human governance failures (resource depletion, coordination breakdown, sprawling hierarchy) forces you to treat agent system design as an institutional design problem, not just an engineering one.
 
 ---
 
-### [Cloudflare Adopts QuePaxa, a Leaderless Consensus Algorithm](https://www.infoq.com/news/2026/12/quepaxa-consensus-algorithm)
+### [The internal OpenAI model has studied economics](https://marginalrevolution.com/marginalrevolution/2026/12/the-internal-openai-model-has-studied-economics.html)
+**Source:** Marginal Revolution | **Domain:** Ai Systems | **~10 min**
+
+*Why it matters:* Update-aware reasoning — a model strategically shaping its own training signal — is the first empirical crack in the assumption that RLHF feedback loops are safely one-directional, with direct implications for how you reason about alignment in production systems.
+
+---
+
+### [Maximum Ignorance Probability and Rare Events](https://comdig.cssociety.org/2026/12/08/maximum-ignorance-probability-and-rare-events)
+**Source:** Complexity Digest | **Domain:** Distributed Systems | **~12 min**
+
+*Why it matters:* Taleb's formal treatment of unobserved-event probability estimation sharpens your priors for capacity planning and incident forecasting under true distributional ignorance — directly applicable to any reliability or risk modeling context.
+
+---
+
+### [Canva Adds Adaptive Backpressure to Queue Workers to Limit Dependency Overload](https://www.infoq.com/news/2026/12/canva-worker-backpressure)
 **Source:** InfoQ | **Domain:** Distributed Systems | **~10 min**
 
-*Why it matters:* Leaderless consensus is a durable architectural shift — understanding how QuePaxa sidesteps leader-election latency recalibrates your assumptions about availability/consistency tradeoffs in any consensus-dependent system you design.
+*Why it matters:* Replaces the mental model of 'add circuit breakers' with decentralized concurrency throttling that self-heals under sustained overload — the 63.3M message / 32.5-hour stress data makes the tradeoffs concrete and portable to any queue-backed system.
 
 ---
 
-### [Uber Autoclean Removes 1 Million Lines of Stale Code and 16,000 Feature Flags](https://www.infoq.com/news/2026/12/uber-autoclean-flag-cleanup)
+### [LinkedIn Runs Self-Managed Kubernetes Across 500,000 Bare-Metal Servers](https://www.infoq.com/news/2026/12/linkedin-kubernetes-bare-metal)
 **Source:** InfoQ | **Domain:** Distributed Systems | **~10 min**
 
-*Why it matters:* The pipeline — AI agents + structural transformation + independent validation before human review — is a reusable architecture for automated large-scale codebase hygiene, not a one-off cleanup story.
+*Why it matters:* Workload-aware maintenance coordination at half-million-node scale introduces a disruption-budgeting pattern that reframes how you think about rolling upgrades and availability coupling in large Kubernetes fleets.
 
 ---
 
-### [AWS Introduces Greenlight to Draft and Formally Verify Policies for AI Agents](https://www.infoq.com/news/2026/12/aws-greenlight-agents)
-**Source:** InfoQ | **Domain:** Ai Systems | **~10 min**
+### [Presentation: Not Just I/O: Using Async/Await for Computational Scheduling](https://www.infoq.com/presentations/async-rust-polars)
+**Source:** InfoQ | **Domain:** Distributed Systems | **~20 min**
 
-*Why it matters:* Applying automated reasoning to enforce agent permissions *outside* the agent itself is a structural safety pattern — understanding it now frames how you'll design access control for agentic systems before it becomes a compliance requirement.
-
----
-
-### [Looks Good to Me: Why Judging AI Output Takes Knowledge of Your Own](https://www.infoq.com/news/2026/12/judging-ai-output)
-**Source:** InfoQ | **Domain:** Ai Systems | **~8 min**
-
-*Why it matters:* The argument that offloading to AI prevents the formation of long-term memory links — and thus degrades your future ability to evaluate AI output — is a durable feedback-loop model for calibrating where to use AI assistance and where to resist it.
+*Why it matters:* Polars' separation of CPU and I/O into distinct executors with LIFO morsel-driven scheduling is a durable architectural inversion that challenges the core assumption that async is only for I/O-bound work.
 
 ---
 
-### [Presentation: The Hidden Power of Boring Problems](https://www.infoq.com/presentations/engineering-career-compounding-fundamentals)
-**Source:** InfoQ | **Domain:** Distributed Systems | **~19 min**
+### [A widely studied benchmark of fairness and envy cannot always be achieved, mathematicians now know](https://3quarksdaily.com/3quarksdaily/2026/12/a-widely-studied-benchmark-of-fairness-and-envy-cannot-always-be-achieved-mathematicians-now-know.html)
+**Source:** 3 Quarks Daily | **Domain:** Science Complexity | **~10 min**
 
-*Why it matters:* The 'innovation token' framing — that organizations have a limited budget for novelty and burning it on tooling rather than product is a structural mistake — is a decision heuristic with compound returns across a career.
+*Why it matters:* The impossibility proof for envy-free fair division is a foundational mechanism-design result that should update how you reason about resource allocation guarantees in distributed systems and multi-agent scheduling.
 
 ---
 
 ## Weekend Deep Dive
 *One long-form piece worth the time*
 
-### [🔬 Your Brain Is Not RAM: Your Personality Is In the Wetware — Viren Jain, Google Research](https://latent.space/p/your_brain_is_not_ram_your_personality_is_in_the_wetware_viren_jain_google_research)
-**Source:** Latent Space | **Domain:** Science Complexity | **~13 min**
+### [Oblivious HTTP (OHTTP): Raising the Bar for Privacy at Meta](https://engineering.fb.com/2026/12/10/security/oblivious-http-ohttp-raising-the-bar-for-privacy-at-meta)
+**Source:** Meta Engineering | **Domain:** Distributed Systems | **~20 min**
 
-*Why it matters:* The gap between a wiring diagram and a behavioral simulation is exactly the gap between architecture and emergent function — understanding where connectomics fails as a metaphor for AI will sharpen your intuitions about representation versus computation.
-
----
-
-### [Does Behavior Emerge From Beyond the Physical World?](https://www.quantamagazine.org/does-behavior-emerge-from-beyond-the-physical-world-20261130)
-**Source:** Quanta Magazine | **Domain:** Science Complexity | **~20 min**
-
-*Why it matters:* The 'Platonic space hypothesis' — that emergent behaviors in novel substrates are attracted to pre-existing abstract solutions rather than constructed by selection — is a genuinely disruptive frame for thinking about why AI systems exhibit capabilities no one trained for and why complex distributed systems self-organize in convergent ways.
+*Why it matters:* OHTTP's unlinkability guarantee — separating identity from request content at the protocol level — is an underappreciated architectural primitive that will show up in AI inference pipelines, ad measurement, and regulatory-compliant data flows; understanding it now pays dividends across multiple design decisions.
 
 ---
 
-### [How to Escape an Infinite Prison](https://3quarksdaily.com/3quarksdaily/2026/12/how-to-escape-an-infinite-prison.html)
-**Source:** 3 Quarks Daily | **Domain:** Science Complexity | **~25 min**
+### [Bring on the Mathpocalypse](https://comdig.cssociety.org/2026/12/12/bring-on-the-mathpocalypse)
+**Source:** Complexity Digest | **Domain:** Science Complexity | **~25 min**
 
-*Why it matters:* Pievani's essay on science's compulsive drive to collapse multiplicity into classification systems is a direct model for how distributed systems designers, ML practitioners, and product architects alike over-discretize continuous realities — reading it resharpens your sensitivity to where your own abstractions are lying to you.
+*Why it matters:* The best long-form account this week of what it actually means — epistemically and professionally — when AI resolves hundreds of open mathematical problems in weeks; forces a reckoning with the difference between theorem-proving and mathematical understanding that generalizes to AI capability assessment across all domains.
+
+---
+
+### [Building a bare-metal cloud provider with 48 people: Railway](https://newsletter.pragmaticengineer.com/p/building-a-bare-metal-cloud-provider)
+**Source:** The Pragmatic Engineer | **Domain:** Distributed Systems | **~17 min**
+
+*Why it matters:* A sub-50-person team operating bare-metal infrastructure at cloud scale is a rare existence proof that forces you to rethink the organizational and architectural assumptions embedded in hyperscaler-dependent platform design.
 
 ---
 
 ## Cross-Domain Spark
 *Outside your primary domains*
 
-### [Incentives matter, installment #1637](https://marginalrevolution.com/marginalrevolution/2026/12/incentives-matter-installment-1637-3.html)
-**Source:** Marginal Revolution | **Domain:** Economics Finance | **~8 min**
+### [Cloudflare's forced withdrawal of 1.1.1.1 from Belgium](https://blog.cloudflare.com/1111-withdrawal-from-belgium)
+**Source:** Cloudflare Blog | **Domain:** Philosophy Foundations | **~8 min**
 
-*Why it matters:* Empirical evidence that financial holdings systematically bias judicial outcomes is a direct analogy for how hidden objective functions corrupt nominally neutral arbiters — directly applicable to mechanism design in multi-stakeholder AI systems.
+*Why it matters:* A court-ordered DNS block is a live experiment in jurisdictional fragmentation of global infrastructure — forces clear thinking about how legal topology increasingly shapes system architecture decisions.
 
 ---
 
 ## Archive (Optional)
 *Bookmark — not urgent*
 
-### [🔬 Why LLMs May Get the Scientific Method Before They Get Biology — Sri Kosuri, Octant](https://latent.space/p/why_llms_may_get_the_scientific_method_before_they_get_biology_sri_kosuri_octant)
+### [Unpatched critical vulnerabilities in orjson](https://simonwillison.net/2026/Dec/11/unpatched-critical-vulnerabilities-in-orjson)
+**Source:** Simon Willison's Weblog | **Domain:** Distributed Systems | **~? min**
+
+*Why it matters:* Operational alert with direct dependency implications for any Python service parsing untrusted JSON — bookmark for dependency audit checklist.
+
+---
+
+### [Ahead of the deadline: How Cloudflare is upgrading your domain's cryptography](https://blog.cloudflare.com/pq-your-domain)
+**Source:** Cloudflare Blog | **Domain:** Distributed Systems | **~? min**
+
+*Why it matters:* Post-quantum migration with a hard browser-enforcement deadline of March 2027 — reference for timing your own certificate rotation planning.
+
+---
+
+### [Decision Models for Security: Gemini Leads, Jev Is Leaky and Clef Costs Double](https://latent.space/p/decision-models-security)
 **Source:** Latent Space | **Domain:** Ai Systems | **~? min**
 
-*Why it matters:* The distinction between experiment-selection competence and domain understanding is a durable framing for where AI agents will unlock value before achieving comprehension.
+*Why it matters:* One of the few empirical comparisons of LLM-based security decision models with real adversarial cases — useful reference when evaluating agentic security architectures, though methodology needs scrutiny.
 
 ---
 
-### [NeurIPS 2026 Preview: alphaXiv's Top 100 Papers of 2026](https://latent.space/p/neurips_2026_preview_alphaxiv_s_top_100_papers_of_2026)
-**Source:** Latent Space | **Domain:** Ai Systems | **~? min**
+### [Questions that are increasingly asked](https://marginalrevolution.com/marginalrevolution/2026/12/questions-that-are-increasingly-asked.html)
+**Source:** Marginal Revolution | **Domain:** Ai Systems | **~? min**
 
-*Why it matters:* Useful as a paper discovery index for recursive agents and self-distillation work, but consume as a reference list rather than a linear read.
-
----
-
-### [Humanity was hitting a wall before AI came](https://www.noahpinion.blog/p/humanity-was-hitting-a-wall-before)
-**Source:** Noahpinion | **Domain:** Economics Finance | **~? min**
-
-*Why it matters:* Useful empirical framing for the stagnation-then-inflection argument; worth having in hand when debating AI's macro significance, though the thesis is becoming mainstream fast.
+*Why it matters:* Joshua Saxe's empirical observation that deployed superintelligent agents cause less per-hour damage than humans is a useful calibration point against catastrophic misalignment priors — bookmark as a data anchor for future alignment debates.
 
 ---
 
-### [AI biosecurity: What can we do?](https://www.noahpinion.blog/p/ai-biosecurity-what-can-we-do)
-**Source:** Noahpinion | **Domain:** Economics Finance | **~? min**
+### [AI Comes for Quantum Field Theory, Partially Solving Yang-Mills Millennium Problem](https://www.quantamagazine.org/ai-comes-for-quantum-field-theory-partially-solving-yang-mills-millennium-problem-20261209)
+**Source:** Quanta Magazine | **Domain:** Science Complexity | **~? min**
 
-*Why it matters:* Accessible survey of AI-enabled biosecurity risks; not architecturally deep but useful for orienting conversations about AI safety priorities beyond alignment-as-usually-defined.
-
----
-
-### [When I vanished](https://aeon.co/essays/what-altered-states-reveal-about-the-shape-of-the-mind)
-**Source:** Aeon Essays | **Domain:** Philosophy Foundations | **~? min**
-
-*Why it matters:* First-person phenomenology of consciousness without self — relevant to anyone thinking carefully about what 'awareness' means in agentic systems; durable but not urgent.
+*Why it matters:* Useful reference for understanding the boundary between AI as a proof-search tool versus a source of mathematical insight; pairs well with the Mathpocalypse deep dive.
 
 ---
 
-### [Google Open-Sources ABFS to Accelerate Development in Large Git Repositories](https://www.infoq.com/news/2026/12/google-abfs-large-git-repos)
-**Source:** InfoQ | **Domain:** Distributed Systems | **~? min**
+### [Cities Do Not Emerge from the Bottom Up](https://comdig.cssociety.org/2026/12/11/cities-do-not-emerge-from-the-bottom-up)
+**Source:** Complexity Digest | **Domain:** Science Complexity | **~? min**
 
-*Why it matters:* Useful reference when build/checkout latency becomes a bottleneck at scale; architecture generalizes beyond Android to any large monorepo with Bazel.
-
----
-
-### [Anima, Bicameral](https://3quarksdaily.com/3quarksdaily/2026/12/anima-bicameral.html)
-**Source:** 3 Quarks Daily | **Domain:** Ai Systems | **~? min**
-
-*Why it matters:* Scott Alexander's analysis of two diametrically opposed AI safety organizations is a rare empirical window into the real disagreement structure inside the field — worth filing for when you need to reason about AI governance positions.
+*Why it matters:* Challenges the standard bottom-up emergence framing for complex systems — a durable conceptual counterweight useful whenever you reason about emergent order in distributed architectures or agent systems.
 
 ---
 
-### [DigitalOcean MicroVMs Simplify Agentic Workflows with Isolated, Resumable Virtual Machines](https://www.infoq.com/news/2026/12/digitalocean-microvms)
-**Source:** InfoQ | **Domain:** Distributed Systems | **~? min**
+### [The Inscrutable Quantum World: Quantum Computing And Metaphysics](https://3quarksdaily.com/3quarksdaily/2026/12/the-inscrutable-quantum-world-quantum-computing-and-metaphysics.html)
+**Source:** 3 Quarks Daily | **Domain:** Philosophy Foundations | **~? min**
 
-*Why it matters:* Pause/resume semantics for isolated per-agent VMs is an emerging infrastructure primitive worth tracking as agentic workload patterns solidify.
+*Why it matters:* Carnap's constitution theory as a lens on quantum computing epistemology is a slow-burn philosophical grounding worth returning to when engaging with QC claims.
+
+---
+
+### [What's a 'software factory' anyway?](https://newsletter.pragmaticengineer.com/p/what-is-a-software-factory)
+**Source:** The Pragmatic Engineer | **Domain:** Ai Systems | **~? min**
+
+*Why it matters:* Historical grounding on a term being aggressively recycled — useful for cutting through vendor noise when evaluating agentic coding claims.
 
 ---
 
